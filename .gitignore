@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (uncomment if you don't want to commit large files)
+# *.csv
+# *.xlsx
+# *.json
+
+# Model files
+*.pkl
+*.h5
+*.joblib
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Output files
+model_comparison_results.csv
+model_comparison_visualization.png
+analysis_output.txt
